@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Try Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <script defer type="module" src="dist/main.js"></script>
+
+  <style>
+    .card {
+      width: 120px;
+      height: 120px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body class="bg-light text-center">
+
+
+
+  <div class="container py-5">
+
+    <h1 class="mb-4"> Memory Game</h1>
+
+    <div class="mb-4">
+      <div class="d-flex justify-content-between">
+        <span>Progress</span>
+        <span id="progress-text">0%</span>
+      </div>
+
+      <div class="progress">
+        <div id="progress-bar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar"
+          style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="game-board" class="py-5 rounded-4 shadow-lg d-grid justify-content-center gap-3"
+      style="grid-template-columns: repeat(4, 120px);">
+    </div>
+
+
+  </div>
+
+
+</body>
+
+</html>
